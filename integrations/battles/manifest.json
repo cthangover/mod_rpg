@@ -1,4 +1,5 @@
 {
+  "depends": ["dialog_base>=0.1.0"],
   "name": "RPG battles",
   "version": "0.1.0",
   "author": "ct",
